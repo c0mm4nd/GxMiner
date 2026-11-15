@@ -1,3 +1,9 @@
+# 警告 WARNING
+
+**GxMiner已不再更新优化，请尝试 RxMiner https://github.com/c0mm4nd/rxminer**
+
+**GxMiner has been archived. Please try RxMiner https://github.com/c0mm4nd/rxminer**
+
 # GxMiner
 
 GxMiner is a highly optimized miner for random-x series algorithm. Binaries are avaliable in [release page](https://github.com/maoxs2/GxMiner/releases)
